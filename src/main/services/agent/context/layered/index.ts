@@ -5,6 +5,13 @@ export { LayeredContextRetriever } from './retriever'
 export { LayeredSummaryGenerator } from './summarizer'
 export { FileSystemLayeredContextStorage } from './storage'
 export { MemuDenseScoreProvider } from './dense-score-provider'
+export { LongMemoryNativeProvider } from './longmemory-provider'
+export type {
+  LongMemoryProvider,
+  LongMemoryProviderOptions,
+  LongMemoryIngestInput,
+  LongMemoryRecallInput
+} from './longmemory-provider'
 export { getLayeredContextConfig, DEFAULT_LAYERED_CONTEXT_CONFIG } from './config'
 export {
   buildTopicReference,
